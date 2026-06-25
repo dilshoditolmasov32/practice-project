@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Книга Тимура</title>
+
+<style>
+body{
+    margin:0;
+    background:#d8c39a;
+    font-family:Georgia, serif;
+    display:flex;
+    justify-content:center;
+    padding:40px;
+}
+
+.book{
+    width:850px;
+    background:#fff8e7;
+    border-radius:12px;
+    overflow:hidden;
+    box-shadow:0 10px 30px rgba(0,0,0,.3);
+}
+
+.cover{
+    background:linear-gradient(135deg,#5b341f,#8b5a2b);
+    color:white;
+    text-align:center;
+    padding:100px 20px;
+}
+
+.cover h1{
+    font-size:50px;
+    margin:0;
+}
+
+.cover p{
+    font-size:22px;
+}
+
+.page{
+    padding:50px;
+    min-height:400px;
+    border-top:1px solid #ddd;
+}
+
+.page h2{
+    color:#5b341f;
+}
+
+.nav{
+    display:flex;
+    justify-content:space-between;
+    margin-top:40px;
+}
+
+.nav a{
+    text-decoration:none;
+    color:#8b5a2b;
+    font-weight:bold;
+}
+</style>
+</head>
+<body>
+
+<div class="book">
+
+    <div class="cover">
+        <h1>Путь Тимура</h1>
+        <p>Автор: Тимур</p>
+    </div>
+
+    <section class="page" id="page1">
+        <h2>Глава 1. Начало</h2>
+        <p>
+            Меня зовут Тимур. Это моя история.
+            Каждый день я узнаю что-то новое,
+            ставлю цели и стараюсь становиться лучше.
+        </p>
+
+        <p>
+            Однажды я решил создать свой собственный сайт-книгу,
+            чтобы сохранить свои идеи и достижения.
+        </p>
+
+        <div class="nav">
+            <span></span>
+            <a href="#page2">Следующая →</a>
+        </div>
+    </section>
+
+    <section class="page" id="page2">
+        <h2>Глава 2. Мечты</h2>
+        <p>
+            У Тимура много целей: изучать технологии,
+            создавать интересные проекты и развивать свои навыки.
+        </p>
+
+        <p>
+            Каждая новая задача становится шагом к будущему успеху.
+        </p>
+
+        <div class="nav">
+            <a href="#page1">← Назад</a>
+            <a href="#page3">Следующая →</a>
+        </div>
+    </section>
+
+    <section class="page" id="page3">
+        <h2>Глава 3. Будущее</h2>
+        <p>
+            Эта книга ещё не закончена.
+            Новые страницы будут появляться вместе с новыми победами,
+            идеями и приключениями Тимура.
+        </p>
+
+        <p>
+            Конец первой версии книги.
+        </p>
+
+        <div class="nav">
+            <a href="#page2">← Назад</a>
+            <span>Конец</span>
+        </div>
+    </section>
+
+</div>
+
+</body>
+</html>
